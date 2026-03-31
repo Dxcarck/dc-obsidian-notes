@@ -162,6 +162,16 @@
               "icon": "lucide-list",
               "title": "创建链接 的大纲"
             }
+          },
+          {
+            "id": "2d720829fc3a77ca",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
         ],
         "currentTab": 4
@@ -172,6 +182,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "i18n:common.i18n": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
@@ -186,6 +197,7 @@
   "lastOpenFiles": [
     "欢迎.md",
     "综合.md",
+    "110.md",
     "创建链接.md"
   ]
 }
